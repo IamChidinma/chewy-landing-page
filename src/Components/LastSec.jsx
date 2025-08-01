@@ -1,4 +1,4 @@
-import Button from "./Button"
+import Button from "./Button/Button"
 const LastSec = () => {
     return (
         <div className="mt-8 font-semibold text-lg">

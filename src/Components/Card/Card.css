@@ -1,0 +1,12 @@
+.Card{
+    width:100%;
+}
+.CardImg{
+  width: 350px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.p{display: flex;
+    padding: 40px;
+}

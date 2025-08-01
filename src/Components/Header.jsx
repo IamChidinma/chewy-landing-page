@@ -1,4 +1,4 @@
-import Button from "./Button";
+import Button from "./Button/Button";
 const Header = () => {
     return (
         <div className="flex flex-col bg-[#1c49c2] w-full h-[7rem] p-3  text-white font-bold">

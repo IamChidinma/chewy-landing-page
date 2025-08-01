@@ -1,13 +1,13 @@
 
 import Header from "./Components/Header"
 import Hero from "./Components/Hero"
-import Card from "./Components/Card"
-import Card2 from "./Components/Card2"
-import items from "./Components/Array"
+import Card from "./Components/Card/Card"
+import Card2 from "./Components/Card/Card2"
+import items from "./Components/Array/Array"
 import Section from "./Components/Section"
 import SectionProducts from './Components/SectionProducts';
 import Pet from "./Components/Pet"
-import contents from "./Components/Arrays"
+import contents from "./Components/Array/Arrays"
 import LastSec from "./Components/LastSec"
 import FinalSec from "./Components/FinalSec"
 import Footer from "./Components/Footer"
